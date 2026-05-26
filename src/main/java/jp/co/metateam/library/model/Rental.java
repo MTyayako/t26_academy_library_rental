@@ -27,40 +27,40 @@ public class Rental {
     private Long employeeId;
 
     //貸出予定日
-    @Column(name = "expectedrentalon")
-    private Date expectedrentalon;
+    @Column(name = "expectedRentalOn")
+    private Date expectedRentalOn;
 
     //返却予定日
-    @Column(name = "expectedreturnon")
-    private Date expectedreturnon;
+    @Column(name = "expectedReturnOn")
+    private Date expectedReturnOn;
 
     //在庫管理番号
-    @Column(name = "stockid")
-    private  Integer stockid;
+    @Column(name = "stockId")
+    private  String stockId;
 
     //貸出ステータス
     @Column(name = "status")
     private  Integer status;
 
     //貸出開始日時
-    @Column(name = "rentaledat")
-    private Timestamp rentaledat;
+    @Column(name = "rentaledAt")
+    private Timestamp rentaledAt;
 
     //返却日時
-    @Column(name = "returnedat")
-    private Timestamp returnedat;
+    @Column(name = "returnedAt")
+    private Timestamp returnedAt;
 
     //キャンセル日時
-    @Column(name = "canceledat")
-    private Timestamp canceledat;
+    @Column(name = "canceledAt")
+    private Timestamp canceledAt;
     
     //登録日時
-    @Column(name = "createdat")
-    private  Timestamp createdat;
+    @Column(name = "createdAt")
+    private  Timestamp createdAt;
 
     //更新日時
-    @Column(name = "updatedat")
-    private Timestamp updatedat;
+    @Column(name = "updatedAt")
+    private Timestamp updatedAt;
     
     // ======================
     // Getter
@@ -70,44 +70,44 @@ public class Rental {
         return this.id;
     }
 
-    public Long getemployeeId() {
+    public Long getEmployeeId() {
         return this.employeeId;
     }
 
-    public Date getexpectedrentalon() {
-        return this.expectedrentalon;
+    public Date getExpectedRentalOn() {
+        return this.expectedRentalOn;
     }
 
-    public Date getexpectedreturnon() {
-        return this.expectedreturnon;
+    public Date getExpectedReturnOn() {
+        return this.expectedReturnOn;
     }
 
-    public Integer getstockId() {
-        return stockid;
+    public String getStockId() {
+        return stockId;
     }
 
-    public Integer getstatus() {
+    public Integer getStatus() {
         return status;
     }
 
-    public Timestamp getrentaledat() {
-        return rentaledat;
+    public Timestamp getRentaledAt() {
+        return rentaledAt;
     }
 
-    public Timestamp getreturnedat() {
-        return returnedat;
+    public Timestamp getReturnedAt() {
+        return returnedAt;
     }
 
-    public Timestamp getcanceledat() {
-        return canceledat;
+    public Timestamp getCanceledAt() {
+        return canceledAt;
     }
 
-    public Timestamp getcreatedat() {
-        return createdat;
+    public Timestamp getCreatedAt() {
+        return createdAt;
     }
 
-    public Timestamp getupdatedat() {
-        return updatedat;
+    public Timestamp getUpdatedAt() {
+        return updatedAt;
     }
 
     // ======================
@@ -118,44 +118,44 @@ public class Rental {
         this.id = id;
     }
 
-    public void setemployeeId(Long employeeId) {
+    public void setEmployeeId(Long employeeId) {
         this.employeeId = employeeId;
     }
 
-    public void setexpectedrentalon(Date expectedrentalon) {
-        this.expectedrentalon = expectedrentalon;
+    public void setExpectedRentalOn(Date expectedRentalOn) {
+        this.expectedRentalOn = expectedRentalOn;
     }
 
-    public void setexpectedreturnon(Date expectedreturnon) {
-        this.expectedreturnon = expectedreturnon;
+    public void setExpectedReturnOn(Date expectedReturnOn) {
+        this.expectedReturnOn = expectedReturnOn;
     }
 
-    public void setstockId(Integer stockid) {
-        this.stockid = stockid;
+    public void setStockId(String stockId) {
+        this.stockId = stockId;
     }
 
-    public void setstatus(Integer status) {
+    public void setStatus(Integer status) {
         this.status = status;
     }
 
-    public void setrentaledat(Timestamp rentaledAt) {
-        this.rentaledat = rentaledAt;
+    public void setRentaledAt(Timestamp rentaledAt) {
+        this.rentaledAt = rentaledAt;
     }
 
-    public void setreturnedat(Timestamp returnedAt) {
-        this.returnedat = returnedAt;
+    public void setReturnedAt(Timestamp returnedAt) {
+        this.returnedAt = returnedAt;
     }
 
-    public void setcanceledat(Timestamp canceledAt) {
-        this.canceledat = canceledAt;
+    public void setCanceledAt(Timestamp canceledAt) {
+        this.canceledAt = canceledAt;
     }
 
-    public void setcreatedat(Timestamp createdAt) {
-        this.createdat = createdAt;
+    public void setCreatedAt(Timestamp createdAt) {
+        this.createdAt = createdAt;
     }
 
-    public void setupdatedat(Timestamp updatedAt) {
-        this.updatedat = updatedAt;
+    public void setUpdatedAt(Timestamp updatedAt) {
+        this.updatedAt = updatedAt;
     }
 }
 

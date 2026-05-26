@@ -46,25 +46,18 @@ public class RentalManageService{
         return rentalList;
     }
 
-        @Autowired
-        private RentalManageRepository rentalRepository;
-        
-        public void save(RentalDto rentalDto) {
-
-        Rental entity = new Rental();
+    @Transactional
+    public void save(RentalDto rentalDto) {
+         Rental entity = new Rental();
 
         // DTO → Entity に値を詰め替え
-        entity.setemployeeId(rentalDto.getEmployeeId());
-
-        entity.setexpectedrentalon(
-                rentalDto.getExpectedrentalon());
-
-        entity.setexpectedreturnon(
-                rentalDto.getExpectedreturnon());
-
-        entity.setstockId(rentalDto.getStockid());
-
-        entity.setstatus(rentalDto.getStatus());
+        entity.setEmployeeId(rentalDto.getEmployeeId());
+        entity.setExpectedRentalOn(
+                rentalDto.getExpectedRentalOn());
+        entity.setExpectedReturnOn(
+                rentalDto.getExpectedReturnOn());
+        entity.setStockId(rentalDto.getStockId());
+        entity.setStatus(rentalDto.getStatus());
 
         // DB保存
         rentalManageRepository.save(entity);

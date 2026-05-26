@@ -85,11 +85,19 @@ public class RentalManageController {
     public String add(@Valid @ModelAttribute RentalDto rentalDto
     ,BindingResult result,Model model){
         if (result.hasErrors()) {
+              System.out.println("❌ バリデーションエラーが発生しています！: " + result.getAllErrors());
+
+            model.addAttribute("rentalStatus", RentalStatus.values());
+            model.addAttribute("accounts", this.accountService.findAll());
+            model.addAttribute("stockList", this.stockService.findAll());
+
             return "rental/add"; // 入力画面に戻す（ビュー名は適宜変更）
         }
+  
+        System.out.println("✅ バリデーションOK！保存処理を実行します: " + rentalDto);
 
         // 保存処理
-        rentalManageService.save(rentalDto);
+        this.rentalManageService.save(rentalDto);
         return "redirect:/rental/index";
     }
 }

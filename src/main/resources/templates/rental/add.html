@@ -33,33 +33,34 @@
                         </div>
                     </div>
                     <div class="mb30">
-                        <label class="input_title" for="expectedrentalon">貸出予定日<span
+                        <label class="input_title" for="expectedRentalOn">貸出予定日<span
                                 class="text-red asterisk">＊</span></label>
-                        <input type="date" id="expectedrentalon" class="form_input" name="expectedrentalon"
-                            th:value="${#dates.format(rentalDto.expectedrentalon, ('yyyy-MM-dd'))}"
+                        <input type="date" id="expectedRentalOn" class="form_input" name="expectedRentalOn" th:field="*{expectedRentalOn}"
+                            th:value="${#dates.format(rentalDto.expectedRentalOn, ('yyyy-MM-dd'))}"
                             placeholder="貸出予定日を入力" required>
-                        <div class="error_msg" th:if="${#fields.hasErrors('expectedrentalon')}"
-                            th:errors="*{expectedrentalon}"></div>
+                        <div class="error_msg" th:if="${#fields.hasErrors('expectedRentalOn')}"
+                            th:errors="*{expectedRentalOn}"></div>
                     </div>
                     <div class="mb30">
-                        <label class="input_title" for="expectedreturnon">返却予定日<span
+                        <label class="input_title" for="expectedReturnOn">返却予定日<span
                                 class="text-red asterisk">＊</span></label>
-                        <input type="date" id="expectedreturnon" class="form_input" name="expectedreturnon"
-                            th:value="${#dates.format(rentalDto.expectedreturnon, ('yyyy-MM-dd'))}"
+                        <input type="date" id="expectedReturnOn" class="form_input" name="expectedReturnOn" th:field="*{expectedReturnOn}"
+                            th:value="${#dates.format(rentalDto.expectedReturnOn, ('yyyy-MM-dd'))}"
                             placeholder="返却予定日を入力" required>
-                        <div class="error_msg" th:if="${#fields.hasErrors('expectedreturnon')}"
+                        <div class="error_msg" th:if="${#fields.hasErrors('expectedReturnOn')}"
                             th:errors="*{expectedReturnOn}"></div>
                     </div>
                     <div class="mb30">
                         <label class="input_title" for="stockMngNumber">在庫管理番号<span
                                 class="text-red asterisk">＊</span></label>
-                        <select id="stockMngNumber" class="form_input" name="stockid" required>
+                        <select id="stockMngNumber" class="form_input" name="stockId" required>
                             <option value="">在庫管理番号を選択</option>
                             <option th:each="stock : ${stockList}" th:value="${stock.id}"
                                 th:text="${stock.id + ' ' + stock.bookMst.title}"
-                                th:selected="${stock.id == rentalDto.stockid}"></option>
+                                th:selected="${stock.id == rentalDto.stockId}"></option>
                         </select>
-                        <div class="error_msg" th:if="${#fields.hasErrors('stockid')}" th:errors="*{stockid}"></div>
+                        <div class="error_msg" th:if="${#fields.hasErrors('stockId')}" 
+                            th:errors="*{stockId}"></div>
                     </div>
                     <div class="mb30">
                         <label class="input_title" for="rentalStatus">貸出ステータス<span
