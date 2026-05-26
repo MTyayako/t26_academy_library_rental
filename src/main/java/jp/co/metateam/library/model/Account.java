@@ -17,7 +17,7 @@ import jakarta.persistence.Table;
 public class Account {
 
     @Id
-    @Column(name = "employee_id", nullable = false, unique = true)
+    @Column(name = "employeeId", nullable = false, unique = true)
     private String employeeId;
 
     @Column(name = "name", nullable = false)
